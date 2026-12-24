@@ -1,0 +1,12 @@
+{
+  "name": "kariyer-koprusu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Devrek MYO - Devrek TSO Dijital Staj ve İş Yeri Eğitimi Eşleştirme Platformu (HTML + Node/SQLite)",
+  "scripts": {
+    "dev": "node --watch server.mjs",
+    "start": "node server.mjs"
+  },
+  "dependencies": {}
+}
