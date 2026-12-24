@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kariyer Köprüsü | Devrek MYO × Devrek TSO</title>
+  <meta name="description" content="Devrek MYO öğrencileri ile Devrek TSO üyesi işletmeleri buluşturan dijital staj ve iş yeri eğitimi eşleştirme platformu.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Kariyer Köprüsü | Devrek MYO × Devrek TSO">
+  <meta property="og:description" content="Devrek MYO öğrencileri ile Devrek TSO üyesi işletmeleri buluşturan dijital staj ve iş yeri eğitimi eşleştirme platformu.">
+  <meta property="og:site_name" content="Kariyer Köprüsü">
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body><div class="landing">
+    <header class="site-header"><div class="site-header-inner">
+    <a href="/" class="site-brand"><svg width="40" height="40" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+    <rect width="48" height="48" rx="13" fill="#0f766e"/>
+    <path d="M10 30.5 24 14l14 16.5" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M15 30.5h18" stroke="#fbbf24" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="24" cy="14" r="3" fill="#fbbf24"/>
+  </svg><span><strong>Kariyer Köprüsü</strong><small>Devrek MYO × Devrek TSO Dijital Staj Platformu</small></span></a>
+    <nav class="site-nav">
+    <a href="/ogrenciler">Öğrenciler</a>
+    <a href="/isletmeler">İşletmeler</a>
+    <a href="/#nasil">Nasıl Çalışır</a>
+    <a href="/#moduller">Modüller</a>
+  </nav><div class="site-actions">{{HEADER_ACTIONS}}</div></div></header>
+    <section class="hero"><div class="hero-inner">
+      <div class="hero-copy">
+        <span class="pill"><span class="pill-dot"></span> Üniversite–Sanayi İş Birliği · 2026-2027</span>
+        <h1>Stajı doğru işletmeyle,<br><em>doğru zamanda</em> buluşturuyoruz.</h1>
+        <p>Devrek MYO öğrencilerinin niteliklerine uygun yerel işletmelerde staj yapmasını sağlayan; başvuru, onay, SGK, dijital staj defteri ve istihdam takibini uçtan uca dijitalleştiren platform.</p>
+        <div class="hero-cta"><a href="#giris" class="btn btn-primary">Platformu keşfet <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a href="#nasil" class="btn btn-outline-light">Nasıl Çalışır?</a></div>
+        <div class="hero-stats">
+          <div><strong>{{STATS_COMPANIES}}</strong><span>TSO onaylı işletme</span></div>
+          <div><strong>{{STATS_POSTINGS}}</strong><span>aktif staj ilanı</span></div>
+          <div><strong>{{STATS_STUDENTS}}</strong><span>öğrenci profili</span></div>
+          <div><strong>{{STATS_PLACEMENTS}}</strong><span>eşleşen staj</span></div>
+        </div>
+      </div>
+      <div class="hero-login" id="giris"><div class="login-card">
+        <div class="login-card-head"><div><h2>Portala Giriş</h2><p>E-posta adresiniz ve şifreniz ile portala erişebilirsiniz.</p></div>
+          <span class="secure-chip"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="" aria-hidden="true"><path d="M5 11h14a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2Z"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> KVKK uyumlu</span></div>
+        <form method="post" action="/giris" class="stack-sm">
+          <div class="field"><label for="hero-email">E-posta</label><input id="hero-email" name="email" type="email" placeholder="ornek@devrek.edu.tr" required></div>
+          <div class="field"><label for="hero-password">Şifre</label><input id="hero-password" name="password" type="password" placeholder="••••••••" required></div>
+          <button class="btn btn-primary btn-block" type="submit">Giriş Yap <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+        </form>
+        <p class="auth-alt-link">Hesabınız yok mu? <a href="/kayit">Öğrenci veya işletme kaydı</a></p>
+      </div></div>
+    </div></section>
+    <section class="landing-strip">
+      <div class="strip-item"><strong>%{{STATS_SATISFACTION}}</strong><span>işletme memnuniyeti</span></div>
+      <div class="strip-item"><strong>{{STATS_EMPLOYMENT}}%</strong><span>staj sonrası istihdam</span></div>
+      <div class="strip-item"><strong>7/24</strong><span>dijital başvuru erişimi</span></div>
+      <div class="strip-item"><strong>6698</strong><span>KVKK uyumlu</span></div>
+    </section>
+    <section class="section-pad" id="nasil"><div class="section-inner">
+      <span class="kicker">Süreç</span><h2>Beş adımda staj eşleşmesi</h2>
+      <div class="step-grid"><article class="step-card"><span class="step-no">01</span><h3>Kurumsal kayıt ve kontenjan</h3><p>Devrek TSO üyesi işletme sicil doğrulamasıyla sisteme katılır, dönem kontenjanını ve aranan becerileri ilan eder.</p></article><article class="step-card"><span class="step-no">02</span><h3>Profil ve başvuru</h3><p>Öğrenci dijital özgeçmişini oluşturur; bölüm ve yetkinlik uyumuna göre sıralanan ilanlara CV&#39;siyle başvurur.</p></article><article class="step-card"><span class="step-no">03</span><h3>Mülakat ve eşleşme</h3><p>İşletme adayları inceler, mülakat daveti gönderir; karşılıklı teyit ile staj eşleşmesi kesinleşir.</p></article><article class="step-card"><span class="step-no">04</span><h3>Evrak ve SGK onayı</h3><p>Staj komisyonu yerleştirmeyi onaylar; MYO idari birimi SGK işe giriş bildirgesini dijital olarak işler.</p></article><article class="step-card"><span class="step-no">05</span><h3>Staj, izleme ve kapanış</h3><p>Haftalık dijital staj defteri, işletme ve danışman değerlendirmesi, istihdam takibi tek panelde.</p></article></div>
+    </div></section>
+    <section class="section-pad section-alt" id="moduller"><div class="section-inner">
+      <span class="kicker">Modüller</span><h2>Tüm paydaşlar için tek platform</h2>
+      <div class="module-grid">
+        <article class="module-card"><span class="module-icon"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></span><h3>Öğrenci</h3><p>Dijital portfolyo, akıllı eşleştirme, CV ile başvuru, dijital staj defteri.</p><a href="/ogrenciler" class="btn btn-outline btn-sm">Öğrenciler için</a></article>
+        <article class="module-card"><span class="module-icon"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4M10 10h4M10 14h4M10 18h4"/></svg></span><h3>İşletme</h3><p>TSO doğrulaması, ilan yönetimi, aday havuzu, mülakat ve değerlendirme.</p><a href="/isletmeler" class="btn btn-outline btn-sm">İşletmeler için</a></article>
+        <article class="module-card"><span class="module-icon"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Komisyon ve TSO</h3><p>İlan ve yerleştirme onayı, SGK takibi, sicil doğrulaması ve raporlama.</p><a href="/giris" class="btn btn-outline btn-sm">Giriş yap</a></article>
+      </div>
+    </div></section>
+    <footer class="site-footer"><div class="site-footer-inner">
+    <div class="footer-brand"><svg width="36" height="36" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+    <rect width="48" height="48" rx="13" fill="#0f766e"/>
+    <path d="M10 30.5 24 14l14 16.5" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M15 30.5h18" stroke="#fbbf24" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="24" cy="14" r="3" fill="#fbbf24"/>
+  </svg><div><strong>Kariyer Köprüsü</strong><p>Zonguldak Bülent Ecevit Üniversitesi Devrek MYO & Devrek Ticaret ve Sanayi Odası</p></div></div>
+    <div class="footer-links"><span>Prototip Sürümü · 2026</span><a href="/ogrenciler">Öğrenciler</a><a href="/isletmeler">İşletmeler</a><a href="/giris">Giriş</a><a href="/kayit">Kayıt</a></div>
+  </div><p class="footer-note">Bu platform bir üniversite-sanayi iş birliği projesidir. Kişisel veriler 6698 sayılı KVKK kapsamında işlenir.</p></footer>
+  </div></body>
+</html>
